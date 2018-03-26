@@ -4,8 +4,8 @@
 * documentation : http://www.opengl-tutorial.org/
 
 ### opengl tutorial 2
-* source code : https://learnopengl.com/
-* documentation : https://github.com/JoeyDeVries/LearnOpenGL
+* source code : https://github.com/JoeyDeVries/LearnOpenGL
+* documentation :  https://learnopengl.com/
 
 ### jetson inferece
 * source code : https://github.com/dusty-nv/jetson-inference
